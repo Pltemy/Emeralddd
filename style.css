@@ -1,0 +1,446 @@
+/* ==========================
+   DAILY CUISINE STYLESHEET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f8f8f8;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+
+header{
+    background:#8B0000;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    position:sticky;
+    top:0;
+}
+
+.logo h1{
+    font-size:32px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover,
+.active{
+    color:gold;
+}
+
+/* Hero */
+
+.hero{
+
+    background:url(images/hero.jpg);
+
+    background-size:cover;
+
+    background-position:center;
+
+    height:90vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+}
+
+.hero-text{
+
+    background:rgba(0,0,0,.55);
+
+    padding:50px;
+
+    border-radius:15px;
+
+}
+
+.hero h2{
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    font-size:20px;
+
+    margin-bottom:30px;
+
+}
+
+.btn{
+
+    background:#ff9800;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:15px 40px;
+
+    border-radius:40px;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:#ff5722;
+
+}
+
+/* Sections */
+
+section{
+
+    padding:80px 10%;
+
+}
+
+section h2{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    color:#8B0000;
+
+    font-size:38px;
+
+}
+
+/* Cards */
+
+.cards{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+}
+
+.card{
+
+    background:white;
+
+    width:320px;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+}
+
+.card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+.card h3{
+
+    margin:15px;
+
+    color:#8B0000;
+
+}
+
+.card p{
+
+    padding:0 15px 20px;
+
+}
+
+/* Lists */
+
+.why ul{
+
+    width:500px;
+
+    margin:auto;
+
+    font-size:20px;
+
+}
+
+.why li{
+
+    margin:15px;
+
+}
+
+/* Aside */
+
+aside{
+
+    background:white;
+
+    width:80%;
+
+    margin:40px auto;
+
+    padding:40px;
+
+    border-left:8px solid orange;
+
+    border-radius:10px;
+
+}
+
+/* Video */
+
+.video{
+
+    text-align:center;
+
+}
+
+video{
+
+    max-width:100%;
+
+    border-radius:12px;
+
+}
+
+/* Tables */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:30px;
+
+}
+
+table,th,td{
+
+    border:1px solid #ccc;
+
+}
+
+th{
+
+    background:#8B0000;
+
+    color:white;
+
+}
+
+th,td{
+
+    padding:15px;
+
+    text-align:center;
+
+}
+
+/* Gallery */
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+}
+
+.gallery img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    border-radius:12px;
+
+    transition:.4s;
+
+}
+
+.gallery img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* Contact */
+
+form{
+
+    width:700px;
+
+    max-width:100%;
+
+    margin:auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:12px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+}
+
+input,
+
+textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border:1px solid #ccc;
+
+    border-radius:6px;
+
+}
+
+textarea{
+
+    height:180px;
+
+}
+
+button{
+
+    background:#8B0000;
+
+    color:white;
+
+    border:none;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+button:hover{
+
+    background:#ff9800;
+
+}
+
+/* Footer */
+
+footer{
+
+    background:#222;
+
+    color:white;
+
+    text-align:center;
+
+    padding:30px;
+
+    margin-top:60px;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+header{
+
+flex-direction:column;
+
+}
+
+nav ul{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+nav li{
+
+margin:10px 0;
+
+}
+
+.hero h2{
+
+font-size:38px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+}
